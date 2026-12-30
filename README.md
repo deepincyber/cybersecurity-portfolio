@@ -1,36 +1,48 @@
-# Security Audits Portfolio
+# Cybersecurity Portfolio 🔐
 
-Welcome to my **Security Audits** repository! This collection documents my hands-on internal security audits, risk assessments, and compliance reviews as I build practical Governance, Risk, and Compliance (GRC) and cybersecurity skills.
+Welcome to my **Cybersecurity Portfolio**!
 
-Each project is organized into its own folder containing the full audit report, completed controls checklist, and prioritized remediation recommendations.
+This repository showcases my hands-on work and practical learning in cybersecurity, with a focus on Security Auditing, Risk Assessment, Network Security, and Incident Analysis.
 
----
-
-## 📂 Audit Index
-
-| Project / Organization | Type | Frameworks Evaluated | Risk Score | Status | Artifacts |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Botium Toys](./botium-toys-audit)** | Internal Security Audit (Hypothetical Retail/E-commerce) | NIST CSF (Identify), PCI DSS, GDPR, SOC 1 / SOC 2 | 8 / 10 (High) | ✅ Completed | [Report](./botium-toys-audit/Botium%20Toys_%20Scope,%20goals,%20and%20risk%20assessment%20report.pdf) · [Checklist](./botium-toys-audit/Controls%20and%20compliance%20checklist.pdf) |
-| *Upcoming Audit* | *TBD* | *TBD* | *TBD* | 🚧 Planned | *Coming soon* |
+Each project includes relevant documentation, analysis, and supporting reports.
 
 ---
 
-## 🔍 Featured Audit: Botium Toys
-* **Scope:** Entire security program including on-premises equipment, employee devices, internal network, e-commerce/database systems, physical security, and legacy systems.
-* **Key Strengths:** Active firewall and antivirus software, physical security controls (locks, CCTV, fire detection), and a 72-hour GDPR breach notification plan.
-* **Critical Gaps:** Missing encryption for cardholder data, lack of least privilege/separation of duties, no Intrusion Detection System (IDS), weak password management, and no backups or disaster recovery plan.
-* **Top Recommendations:** Deploy encryption (AES-256/TLS), enforce Role-Based Access Control (RBAC), roll out a centralized password manager, install an IDS, and establish automated backups alongside a formal asset inventory.
+## 📂 Projects
+
+### 1. Security Audits & Risk Assessments
+
+| Project | Type | Status |
+| :--- | :--- | :--- |
+| [Botium Toys](./botium-toys-audit) | Internal Security Audit | ✅ Completed |
+
+Security controls assessment, risk identification, compliance evaluation, and remediation recommendations.
+
+### 2. Incident Reports & Network Analysis
+
+| Project | Type | Status |
+| :--- | :--- | :--- |
+| [Network Traffic Analysis](./incident-reports/network-traffic-analysis) | DNS & ICMP Incident Analysis | ✅ Completed |
+
+Investigation of network communication failures through packet capture analysis and incident documentation.
 
 ---
 
-## 🛠️ Core Focus Areas & Methodologies
-* **Risk Assessment & Asset Management:** NIST Cybersecurity Framework (CSF)
-* **Regulatory & Industry Compliance:** PCI DSS, GDPR, SOC 1 / SOC 2
-* **Technical & Physical Controls:** Access control (RBAC/least privilege), network defense (firewalls, IDS), endpoint protection, encryption, and disaster recovery planning
+## 🛠️ Areas of Interest
 
----
+- Security Auditing & GRC
+- Risk Assessment & Compliance
+- Network Security
+- SOC Analysis & Incident Response
+- Threat Detection
+- Python for Security Automation
 
 ## 📫 Connect With Me
-* **LinkedIn:** (https://www.linkedin.com/in/deepincyber/)
-* **Email:** (singh.deepanshu.cyber@gmail.com)
-* **GitHub:** (https://github.com/deepincyber)
+
+- **LinkedIn:** [Deepanshu](https://www.linkedin.com/in/deepincyber/)
+- **GitHub:** [deepincyber](https://github.com/deepincyber)
+- **Email:** singh.deepanshu.cyber@gmail.com
+
+---
+
+*Learning by doing. Building practical cybersecurity skills, one project at a time.*
