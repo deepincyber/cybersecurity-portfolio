@@ -22,7 +22,7 @@ Security controls assessment, risk identification, compliance evaluation, and re
 
 | Project | Type | Status |
 | :--- | :--- | :--- |
-| [Network Traffic Analysis](./incident-reports/network-traffic-analysis) | DNS & ICMP Incident Analysis | ✅ Completed |
+| [Network Traffic Analysis](./network-traffic-analysis) | DNS & ICMP Incident Analysis | ✅ Completed |
 
 Investigation of network communication failures through packet capture analysis and incident documentation.
 
